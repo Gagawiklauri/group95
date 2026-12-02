@@ -1,0 +1,15 @@
+    body {
+      font-family: sans-serif;
+      max-width: 600px;
+      margin: 20px auto;
+      line-height: 1.6;
+    }
+    .task {
+      border: 1px solid #ccc;
+      padding: 15px;
+      margin-bottom: 15px;
+      border-radius: 8px;
+    }
+    h3 {
+      margin-top: 0;
+    }

@@ -1,0 +1,40 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: black;
+}
+
+
+#mainI{
+    width: 1530px;
+    margin-top: -10px;
+    margin-left: -10px;
+}
+
+h1{
+    color: whitesmoke;
+}
+
+#in{
+    display: flex;
+    align-items: center;
+    margin-top: -250px;
+    gap: 348px;
+    justify-self: center;
+}
+
+#text{
+    width: 480px;
+    height: 40px;
+    background-color: #25273D;
+    margin-left: 520px;
+    margin-top: 50px;
+}
+
+#todoBox{
+    background-color: #25273D;
+    
+}
